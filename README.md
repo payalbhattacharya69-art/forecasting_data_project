@@ -1,5 +1,8 @@
 # 📊 Excel Time Series Forecasting Project
 
+<img width="1555" height="757" alt="image" src="https://github.com/user-attachments/assets/b6194ad3-326e-4376-aaf9-ffa90a7c2832" />
+
+
 ## 📌 Project Overview
 This project focuses on performing time-series forecasting using Microsoft Excel. Historical data is analyzed to predict future trends using built-in forecasting techniques and statistical methods.
 
